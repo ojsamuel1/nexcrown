@@ -18,6 +18,7 @@
     @media(max-width:680px){.wrap{width:min(100% - 28px,1180px)}.nav{height:66px;gap:12px}.brand{font-size:13px}.brand img{width:34px;height:34px}.menu{display:block;margin-left:auto}.links{display:none;position:absolute;top:66px;left:0;right:0;background:#0c0d12;padding:18px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.links.open{display:flex}.links a{padding:7px 0;font-size:14px}.nav-cta{display:none}.hero{min-height:440px;background-position:58% center}.hero-inner{padding:65px 0 45px}.hero p{font-size:14px}.section{padding:32px 0}.section-head{align-items:start;flex-direction:column}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card-body{padding:11px}.card h3{font-size:13px}.card p{font-size:11px;min-height:48px}.feature{grid-template-columns:1fr;padding:14px;gap:14px}.feature img{height:190px}.feature h2{font-size:25px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <header class="topbar">
@@ -80,5 +81,6 @@
   document.querySelectorAll('[data-detail]').forEach(btn=>btn.addEventListener('click',()=>{alert(btn.dataset.detail+'\\n\\nSeries information and episode playback will be available when the NEX CROWN content backend is connected.')}));
   try{const saved=JSON.parse(localStorage.getItem('nexWatchlist')||'[]');document.querySelectorAll('[data-save]').forEach(btn=>{if(saved.some(x=>x.title===btn.dataset.save))btn.textContent='✓ Saved'})}catch{}
 </script>
+  <script src="assets/js/app.js"></script>
 </body>
 </html>
