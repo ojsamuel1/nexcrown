@@ -1,58 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#08090D">
-<title>NEX Premium | NEX CROWN</title>
-<style>
-:root{--bg:#08090d;--panel:#12141b;--panel2:#191c25;--gold:#d6b45c;--gold2:#f1d991;--text:#f1eee6;--muted:#a5a39d;--line:#292b32}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.top{height:72px;padding:0 clamp(18px,5vw,70px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#090a0f;position:sticky;top:0;z-index:5}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px}.brand img{width:39px;height:39px;object-fit:contain}.brand span{color:var(--gold)}nav{display:flex;gap:25px;color:#c7c4bc;font-size:13px}nav a:hover,nav a.active{color:var(--gold)}.wrap{width:min(1160px,92%);margin:36px auto 75px}.eyebrow{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:2.3px;text-transform:uppercase}.hero{text-align:center;padding:42px 20px 48px;background:radial-gradient(ellipse at 50% 0%,#4b3c1e55,transparent 58%),linear-gradient(180deg,#15130e,#0c0d12);border:1px solid #544729;border-radius:18px;overflow:hidden}.crown{font-size:34px;color:var(--gold);margin-bottom:12px}.hero h1{font-size:clamp(34px,6vw,58px);letter-spacing:-2px;margin:9px 0 12px}.hero h1 span{color:var(--gold)}.hero p{color:#c2bdb1;max-width:620px;margin:0 auto;line-height:1.7;font-size:14px}.hero .cta{display:inline-block;margin-top:22px;background:var(--gold);color:#111;padding:13px 22px;border-radius:7px;font-size:12px;font-weight:900;letter-spacing:.5px}.section{margin-top:36px}.section-head{text-align:center;margin-bottom:20px}.section-head h2{font-size:27px;margin:7px 0}.section-head p{color:var(--muted);font-size:13px;margin:0}.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}.plan{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:23px;display:flex;flex-direction:column}.plan.featured{border-color:var(--gold);background:linear-gradient(160deg,#211d13,#12141b 55%)}.tag{position:absolute;top:0;right:18px;transform:translateY(-1px);background:var(--gold);color:#111;padding:7px 10px;border-radius:0 0 6px 6px;font-size:9px;font-weight:900;letter-spacing:1px}.plan h3{font-size:18px;margin:0 0 7px}.plan .desc{font-size:12px;color:var(--muted);min-height:34px}.price{margin:20px 0 17px;font-size:34px;font-weight:900;letter-spacing:-1px}.price small{font-size:12px;font-weight:500;color:var(--muted);letter-spacing:0}.features{list-style:none;padding:0;margin:0 0 22px;flex:1}.features li{font-size:12px;color:#d1cdc3;padding:9px 0;border-bottom:1px solid #292a30}.features li:before{content:"✓";color:var(--gold);font-weight:900;margin-right:9px}.choose{width:100%;padding:12px;border-radius:6px;border:1px solid #5d5134;background:transparent;color:var(--gold2);font-size:11px;font-weight:900}.featured .choose{background:var(--gold);color:#111;border-color:var(--gold)}.choose:hover{filter:brightness(1.08)}.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.benefit{padding:18px 14px;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:9px}.benefit .symbol{font-size:23px;color:var(--gold);margin-bottom:9px}.benefit b{display:block;font-size:12px}.benefit span{display:block;color:var(--muted);font-size:10px;line-height:1.5;margin-top:6px}.faq{max-width:780px;margin:0 auto}.faq details{padding:15px 0;border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font-size:13px;color:#e8e3d8}.faq details p{color:var(--muted);font-size:12px;line-height:1.7}.legal{margin-top:25px;color:#89867f;font-size:10px;line-height:1.7;text-align:center}.footer{border-top:1px solid var(--line);padding:25px 5%;color:#777;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer b{color:var(--gold)}@media(max-width:800px){.plans{grid-template-columns:1fr}.plan{padding:21px}.plan .desc{min-height:0}.benefits{grid-template-columns:repeat(2,1fr)}}@media(max-width:760px){.top{height:auto;min-height:65px;flex-wrap:wrap;padding:12px 5%;gap:12px}nav{order:2;width:100%;overflow-x:auto;gap:20px;padding-bottom:4px}nav a{white-space:nowrap}.wrap{margin-top:24px}.hero{padding:34px 16px}.hero h1{letter-spacing:-1px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08090D">
+  <meta name="description" content="Explore NEX CROWN membership experiences. Compare Free, Premium and Family benefits.">
+  <title>Membership | NEX CROWN</title>
+  <link rel="icon" href="assets/images/nex-crown-logo.png">
   <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    :root{--pm-bg:#08090d;--pm-panel:#12141b;--pm-panel2:#191c25;--pm-gold:#d6b45c;--pm-white:#f1eee6;--pm-muted:#aaa69b;--pm-line:#ffffff18}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--pm-bg);color:var(--pm-white);font-family:var(--sans,Inter,system-ui,sans-serif)}
+    .pm-header{min-height:72px;padding:12px clamp(18px,5vw,70px);display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--pm-line);background:#090a0ff2;position:sticky;top:0;z-index:10;backdrop-filter:blur(16px)}
+    .pm-brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:2px}.pm-brand img{width:42px;height:42px;object-fit:contain}.pm-brand span{color:var(--pm-gold)}
+    .pm-nav{display:flex;align-items:center;gap:clamp(12px,2.2vw,25px);font-size:12px;color:#c7c2b8;overflow-x:auto}.pm-nav a{white-space:nowrap}.pm-nav a:hover,.pm-nav a[aria-current=page]{color:var(--pm-gold)}
+    .pm-wrap{width:min(1160px,92%);margin:34px auto 76px}
+    .pm-hero{position:relative;text-align:center;padding:clamp(38px,6vw,68px) 20px 58px;border:1px solid #59492b;border-radius:16px;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#8b6b2d36,transparent 56%),linear-gradient(180deg,#17150f,#0c0d12)}
+    .pm-hero:after{content:"";position:absolute;inset:auto 12% -100px;height:160px;background:#d6b45c14;filter:blur(55px);pointer-events:none}
+    .pm-kicker{font-size:10px;letter-spacing:2.6px;font-weight:800;color:var(--pm-gold);text-transform:uppercase}
+    .pm-crown{font-size:35px;color:var(--pm-gold);margin:12px 0}
+    .pm-hero h1{font:600 clamp(36px,6vw,66px)/1.06 var(--serif,Georgia,serif);letter-spacing:-1.8px;margin:8px 0 16px}.pm-hero h1 em{font-style:normal;color:var(--pm-gold)}
+    .pm-hero p{max-width:650px;margin:0 auto;color:#c8c3b8;font-size:14px;line-height:1.85}
+    .pm-hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .pm-btn{display:inline-flex;justify-content:center;align-items:center;min-height:45px;padding:12px 20px;border-radius:5px;border:1px solid var(--pm-gold);background:var(--pm-gold);color:#17130c;font-size:11px;font-weight:900;letter-spacing:.7px;text-transform:uppercase;cursor:pointer}
+    .pm-btn.secondary{background:transparent;color:var(--pm-gold2,#f1d991);border-color:#8d7542}.pm-btn:hover{filter:brightness(1.08)}
+    .pm-section{margin-top:54px}.pm-section-head{text-align:center;margin-bottom:24px}.pm-section-head h2{font:500 clamp(28px,4vw,40px)/1.15 var(--serif,Georgia,serif);margin:8px 0}.pm-section-head p{max-width:640px;margin:0 auto;color:var(--pm-muted);font-size:13px;line-height:1.7}
+    .pm-billing{display:flex;justify-content:center;align-items:center;gap:10px;margin:24px 0 26px;flex-wrap:wrap}.pm-billing-label{font-size:12px;color:#c9c4b9}.pm-switch{display:inline-flex;padding:4px;border:1px solid #ffffff24;border-radius:30px;background:#111319;gap:3px}.pm-switch button{border:0;border-radius:24px;padding:9px 15px;background:transparent;color:#c5c0b5;font-size:11px;font-weight:800;cursor:pointer}.pm-switch button[aria-pressed=true]{background:var(--pm-gold);color:#17130c}.pm-note{font-size:10px;color:var(--pm-muted)}
+    .pm-plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+    .pm-plan{position:relative;display:flex;flex-direction:column;padding:25px 22px 22px;background:linear-gradient(155deg,#171a22,#101116);border:1px solid var(--pm-line);border-radius:10px;min-width:0}
+    .pm-plan.featured{border-color:var(--pm-gold);background:radial-gradient(ellipse at 50% 0%,#d6b45c1c,transparent 54%),linear-gradient(155deg,#211d13,#111319 65%);box-shadow:0 18px 50px #0005}
+    .pm-ribbon{position:absolute;right:16px;top:0;background:var(--pm-gold);color:#17130c;padding:7px 10px;border-radius:0 0 5px 5px;font-size:9px;font-weight:900;letter-spacing:1px}
+    .pm-plan-label{color:var(--pm-gold);font-size:9px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+    .pm-plan h3{font:600 25px var(--serif,Georgia,serif);margin:8px 0 5px}.pm-plan-desc{min-height:43px;color:var(--pm-muted);font-size:12px;line-height:1.65}
+    .pm-price{margin:20px 0 3px;font-size:25px;font-weight:900;letter-spacing:-.5px}.pm-price small{font-size:11px;font-weight:500;color:var(--pm-muted);letter-spacing:0}
+    .pm-price-caption{min-height:18px;color:#8f8b82;font-size:10px}
+    .pm-plan ul{list-style:none;padding:0;margin:18px 0 22px;flex:1}.pm-plan li{position:relative;padding:9px 0 9px 21px;border-bottom:1px solid #ffffff10;color:#d6d1c7;font-size:11px;line-height:1.5}.pm-plan li:before{content:"✓";position:absolute;left:0;color:var(--pm-gold);font-weight:900}
+    .pm-plan .pm-btn{width:100%;margin-top:auto}.pm-plan .pm-btn:disabled{opacity:.7;cursor:default}
+    .pm-disclosure{max-width:780px;margin:18px auto 0;text-align:center;color:#8f8b82;font-size:10px;line-height:1.7}
+    .pm-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.pm-benefit{padding:20px 15px;text-align:center;background:var(--pm-panel);border:1px solid var(--pm-line);border-radius:8px}.pm-benefit .symbol{font-size:23px;color:var(--pm-gold);margin-bottom:9px}.pm-benefit b{display:block;font-size:12px}.pm-benefit span{display:block;color:var(--pm-muted);font-size:10px;line-height:1.6;margin-top:7px}
+    .pm-table-wrap{overflow-x:auto;border:1px solid var(--pm-line);border-radius:9px;background:#101116}.pm-table{width:100%;border-collapse:collapse;min-width:620px}.pm-table th,.pm-table td{padding:15px 17px;border-bottom:1px solid #ffffff12;text-align:center;font-size:11px}.pm-table th:first-child,.pm-table td:first-child{text-align:left;color:#ddd8cd}.pm-table th{color:var(--pm-gold);font-size:10px;letter-spacing:1px;text-transform:uppercase}.pm-table td{color:#bcb7ac}.pm-table tr:last-child td{border-bottom:0}.pm-check{color:var(--pm-gold)!important;font-weight:900}
+    .pm-faq{max-width:800px;margin:0 auto}.pm-faq details{padding:16px 0;border-bottom:1px solid var(--pm-line)}.pm-faq summary{cursor:pointer;color:#e8e3d8;font-size:13px;font-weight:700}.pm-faq details p{margin:10px 0 0;color:var(--pm-muted);font-size:12px;line-height:1.8}
+    .pm-callout{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:25px 28px;border:1px solid #d6b45c40;border-radius:9px;background:radial-gradient(ellipse at 80% 50%,#d6b45c18,transparent 45%),#111319}.pm-callout h3{font:500 25px var(--serif,Georgia,serif);margin:0 0 5px}.pm-callout p{margin:0;color:var(--pm-muted);font-size:11px;line-height:1.7}
+    .pm-footer{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:25px 5%;border-top:1px solid var(--pm-line);color:#858178;font-size:10px}.pm-footer b{color:var(--pm-gold)}
+    .pm-status{display:none;margin:18px auto 0;max-width:650px;padding:13px 16px;border:1px solid #d6b45c66;border-radius:6px;background:#d6b45c12;color:#f1eee6;font-size:12px;line-height:1.6;text-align:center}.pm-status.show{display:block}
+    @media(max-width:850px){.pm-plans{grid-template-columns:1fr;max-width:540px;margin:auto}.pm-plan-desc,.pm-price-caption{min-height:0}.pm-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:700px){.pm-header{align-items:flex-start;flex-direction:column;gap:12px}.pm-nav{width:100%;padding-bottom:3px;gap:19px}.pm-wrap{margin-top:22px}.pm-hero{padding:34px 17px 40px}.pm-callout{align-items:flex-start;flex-direction:column;padding:22px}.pm-section{margin-top:43px}}
+    @media(max-width:390px){.pm-benefits{grid-template-columns:1fr}.pm-plan{padding:22px 17px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-<header class="top">
-<a class="brand" href="index.html"><img src="assets/images/nex-crown-logo.png" alt="NEX CROWN"><span>NEX CROWN</span></a>
-<nav aria-label="Main navigation"><a href="index.html">Home</a><a href="movies.html">Movies</a><a href="drama.html">NEX Series</a><a href="football.html">NEX Sports</a><a class="active" href="premium.html">Premium</a><a href="profile.html">My NEX</a></nav>
+<header class="pm-header">
+  <a class="pm-brand" href="index.html"><img src="assets/images/nex-crown-logo.png" alt="NEX CROWN logo"><span>NEX CROWN</span></a>
+  <nav class="pm-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a><a href="movies.html">Movies</a><a href="drama.html">NEX Series</a><a href="football.html">NEX Sports</a><a href="premium.html" aria-current="page">Premium</a><a href="profile.html">My NEX</a>
+  </nav>
 </header>
-<main class="wrap">
-<section class="hero">
-<div class="crown">♛</div><div class="eyebrow">THE NEX CROWN EXPERIENCE</div>
-<h1>Entertainment, <span>elevated.</span></h1>
-<p>Make more room for the stories, series and sports you love. Explore a premium experience designed around your time and your screen.</p>
-<a class="cta" href="#plans">EXPLORE MEMBERSHIP PLANS</a>
-</section>
-<section class="section" id="plans">
-<div class="section-head"><div class="eyebrow">CHOOSE YOUR EXPERIENCE</div><h2>NEX membership plans</h2><p>Plan names and prices below are illustrative placeholders, not active offers.</p></div>
-<div class="plans">
-<article class="plan"><h3>NEX Free</h3><div class="desc">Discover entertainment with an ad-supported experience.</div><div class="price">₦0 <small>/ month</small></div><ul class="features"><li>Browse available catalogue</li><li>Ad-supported eligible viewing</li><li>Selected trailers and previews</li><li>Basic profile experience</li></ul><button class="choose" data-plan="NEX Free">CURRENT EXPERIENCE</button></article>
-<article class="plan featured"><span class="tag">POPULAR PREVIEW</span><h3>NEX Premium</h3><div class="desc">More freedom and fewer interruptions.</div><div class="price">₦— <small>/ month</small></div><ul class="features"><li>Ad-free eligible viewing</li><li>Premium catalogue access</li><li>Continue watching across devices</li><li>Enhanced viewing preferences</li><li>Priority support when available</li></ul><button class="choose" data-plan="NEX Premium">SELECT PREMIUM</button></article>
-<article class="plan"><h3>NEX Family</h3><div class="desc">A shared entertainment experience for your household.</div><div class="price">₦— <small>/ month</small></div><ul class="features"><li>Multiple profile support</li><li>Age-appropriate profile options</li><li>Shared membership benefits</li><li>Personalised recommendations</li></ul><button class="choose" data-plan="NEX Family">SELECT FAMILY</button></article>
-</div>
-</section>
-<section class="section">
-<div class="section-head"><div class="eyebrow">WHY NEX PREMIUM</div><h2>More of what you love</h2></div>
-<div class="benefits">
-<div class="benefit"><div class="symbol">✦</div><b>Ad-free viewing</b><span>For eligible titles while an active paid plan applies.</span></div>
-<div class="benefit"><div class="symbol">▣</div><b>Your profiles</b><span>Keep preferences and recommendations organised.</span></div>
-<div class="benefit"><div class="symbol">◈</div><b>Premium library</b><span>Access titles available under your region and plan.</span></div>
-<div class="benefit"><div class="symbol">⌁</div><b>Watch anywhere</b><span>Supported devices and features, subject to availability.</span></div>
-</div>
-</section>
-<section class="section faq">
-<div class="section-head"><div class="eyebrow">HELP CENTRE</div><h2>Membership questions</h2></div>
-<details><summary>Can I subscribe and pay right now?</summary><p>Not yet. Payment checkout and subscription management have not been connected. No payment will be collected from this preview page.</p></details>
-<details><summary>Will Premium remove every advertisement?</summary><p>The intended paid experience is ad-free for eligible content. Sponsorship placements, live-event rules and content-specific exceptions will be clearly described before launch.</p></details>
-<details><summary>Can I cancel my membership?</summary><p>Cancellation and renewal controls will be available once the subscription service is implemented. Final terms will be published before paid memberships open.</p></details>
-<details><summary>Will all football matches be available?</summary><p>Only football broadcasts and content for which NEX CROWN has the necessary distribution rights can be offered. Availability may vary by country.</p></details>
-</section>
-<p class="legal">All plan names, benefits and prices on this preview are subject to final product design, regional availability and published terms. Do not submit payment details on this page. NEX CROWN will only offer films, series and sports broadcasts where the appropriate rights and permissions are in place.</p>
+<main class="pm-wrap">
+  <section class="pm-hero">
+    <div class="pm-kicker">THE NEX CROWN MEMBERSHIP</div>
+    <div class="pm-crown" aria-hidden="true">♛</div>
+    <h1>Your entertainment.<br><em>Your way.</em></h1>
+    <p>Choose the NEX experience that fits your household. Discover stories, follow the action and keep your entertainment organised across supported devices.</p>
+    <div class="pm-hero-actions"><a class="pm-btn" href="#membership-plans">Explore membership</a><a class="pm-btn secondary" href="profile.html">Go to My NEX</a></div>
+  </section>
+
+  <section class="pm-section" id="membership-plans">
+    <div class="pm-section-head"><div class="pm-kicker">MEMBERSHIP OPTIONS</div><h2>Find your NEX experience</h2><p>Compare the planned membership experiences. Final prices, availability and benefits will be published before subscriptions open.</p></div>
+    <div class="pm-billing" aria-label="Billing period preview">
+      <span class="pm-billing-label">Billing view</span>
+      <div class="pm-switch" role="group" aria-label="Choose billing view">
+        <button type="button" data-cycle="monthly" aria-pressed="true">Monthly</button>
+        <button type="button" data-cycle="annual" aria-pressed="false">Annual</button>
+      </div>
+      <span class="pm-note" id="cycle-note">Monthly membership preview</span>
+    </div>
+    <div class="pm-plans">
+      <article class="pm-plan">
+        <div class="pm-plan-label">Start exploring</div><h3>NEX Free</h3><div class="pm-plan-desc">A simple way to discover the NEX CROWN world.</div>
+        <div class="pm-price">₦0 <small>/ always</small></div><div class="pm-price-caption">No paid subscription required</div>
+        <ul><li>Browse available titles and sports coverage</li><li>Ad-supported eligible viewing</li><li>Selected trailers and previews</li><li>Basic personal watchlist on supported devices</li></ul>
+        <button class="pm-btn secondary" type="button" data-plan="NEX Free">Continue with Free</button>
+      </article>
+      <article class="pm-plan featured">
+        <span class="pm-ribbon">PLANNED PREMIUM</span><div class="pm-plan-label">For uninterrupted discovery</div><h3>NEX Premium</h3><div class="pm-plan-desc">A more focused entertainment experience for one viewer.</div>
+        <div class="pm-price">Price announced at launch</div><div class="pm-price-caption" data-price-caption>Monthly billing option planned</div>
+        <ul><li>Ad-free eligible on-demand viewing</li><li>Access to the Premium catalogue where licensed</li><li>Personal watchlist and viewing progress</li><li>Supported playback quality and device options</li><li>Membership and renewal controls when connected</li></ul>
+        <button class="pm-btn" type="button" data-plan="NEX Premium">Choose Premium</button>
+      </article>
+      <article class="pm-plan">
+        <div class="pm-plan-label">Made to share</div><h3>NEX Family</h3><div class="pm-plan-desc">A planned shared membership for households.</div>
+        <div class="pm-price">Price announced at launch</div><div class="pm-price-caption" data-price-caption>Monthly billing option planned</div>
+        <ul><li>Multiple individual profiles, subject to final limits</li><li>Age-appropriate profile settings planned</li><li>Separate watchlists and recommendations</li><li>Family membership management</li><li>Benefits based on regional content rights</li></ul>
+        <button class="pm-btn secondary" type="button" data-plan="NEX Family">Choose Family</button>
+      </article>
+    </div>
+    <div class="pm-status" id="plan-status" role="status" aria-live="polite"></div>
+    <p class="pm-disclosure">This is a membership design preview, not an offer to purchase. Checkout, subscriptions, recurring billing and payment verification are not connected. No payment will be requested or collected here.</p>
+  </section>
+
+  <section class="pm-section">
+    <div class="pm-section-head"><div class="pm-kicker">THE BENEFITS</div><h2>Designed around your viewing</h2><p>Membership benefits will apply only to features and titles available in your country and under the rights secured by NEX CROWN.</p></div>
+    <div class="pm-benefits">
+      <div class="pm-benefit"><div class="symbol" aria-hidden="true">✦</div><b>Ad-free eligible viewing</b><span>Paid membership is planned to remove standard ads from eligible on-demand titles.</span></div>
+      <div class="pm-benefit"><div class="symbol" aria-hidden="true">◈</div><b>Your own space</b><span>Keep watchlists, profiles and viewing preferences organised.</span></div>
+      <div class="pm-benefit"><div class="symbol" aria-hidden="true">▣</div><b>Premium catalogue</b><span>Discover selected films and series licensed for your region.</span></div>
+      <div class="pm-benefit"><div class="symbol" aria-hidden="true">⌁</div><b>Across supported devices</b><span>Continue viewing where device and account services support it.</span></div>
+    </div>
+  </section>
+
+  <section class="pm-section">
+    <div class="pm-section-head"><div class="pm-kicker">AT A GLANCE</div><h2>Compare membership features</h2><p>A straightforward comparison of the intended membership structure.</p></div>
+    <div class="pm-table-wrap">
+      <table class="pm-table">
+        <thead><tr><th>Feature</th><th>NEX Free</th><th>NEX Premium</th><th>NEX Family</th></tr></thead>
+        <tbody>
+          <tr><td>Browse available catalogue</td><td class="pm-check">✓</td><td class="pm-check">✓</td><td class="pm-check">✓</td></tr>
+          <tr><td>Ad-supported eligible viewing</td><td class="pm-check">✓</td><td>—</td><td>—</td></tr>
+          <tr><td>Ad-free eligible on-demand viewing</td><td>—</td><td class="pm-check">✓</td><td class="pm-check">✓</td></tr>
+          <tr><td>Premium licensed catalogue</td><td>Selected</td><td class="pm-check">✓</td><td class="pm-check">✓</td></tr>
+          <tr><td>Multiple personal profiles</td><td>—</td><td>To be confirmed</td><td class="pm-check">Planned</td></tr>
+          <tr><td>Secure subscription management</td><td>—</td><td>Planned</td><td>Planned</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="pm-disclosure">Feature comparison describes the intended product direction. Exact limits, exclusions and availability will be stated in the final membership terms.</p>
+  </section>
+
+  <section class="pm-section pm-faq">
+    <div class="pm-section-head"><div class="pm-kicker">MEMBERSHIP SUPPORT</div><h2>Frequently asked questions</h2></div>
+    <details><summary>Can I subscribe and pay right now?</summary><p>No. This page is a frontend preview. Payment checkout, subscription records, recurring billing and server-side payment verification have not yet been implemented. No payment is taken here.</p></details>
+    <details><summary>Which payment methods will NEX CROWN support?</summary><p>Paystack is planned for Nigerian customers, alongside suitable international payment providers. The final supported methods and countries will be confirmed after provider integration and testing.</p></details>
+    <details><summary>Will Premium remove every advertisement?</summary><p>The intended benefit is ad-free eligible on-demand viewing. Sponsorships, live-event placements and other exceptions will be clearly explained in the final terms before subscriptions open.</p></details>
+    <details><summary>Can I cancel or change my plan?</summary><p>Plan changes, cancellation, renewal dates and refunds will be managed through secure account and payment services once those integrations are complete.</p></details>
+    <details><summary>Will every film, series and football match be included?</summary><p>No. Availability depends on distribution and broadcasting rights, territory, membership level and the relevant content agreements.</p></details>
+    <details><summary>Can I share a Family membership?</summary><p>A Family option is planned. The number of profiles, simultaneous streams, household rules and parental controls will be confirmed before launch.</p></details>
+  </section>
+
+  <section class="pm-section pm-callout">
+    <div><h3>Your NEX experience starts here.</h3><p>Explore the catalogue today, or visit My NEX to see the account experience as it develops.</p></div>
+    <a class="pm-btn secondary" href="profile.html">Explore My NEX</a>
+  </section>
 </main>
-<footer class="footer"><span>© 2026 <b>NEX CROWN</b>. YOUR WORLD. YOUR ENTERTAINMENT.</span><span>Membership preview · Secure checkout coming later</span></footer>
+<footer class="pm-footer"><span>© <span data-year>2026</span> <b>NEX CROWN</b> · YOUR WORLD. YOUR ENTERTAINMENT.</span><span>Membership preview · Secure checkout is not yet connected</span></footer>
 <script>
-document.querySelectorAll('[data-plan]').forEach(button=>button.addEventListener('click',()=>{const plan=button.dataset.plan;if(plan==='NEX Free'){alert('You are viewing the NEX Free preview.');return;}alert(plan+' is not available for purchase yet. Secure subscription checkout will be added before launch. No payment has been taken.');}));
+(() => {
+  const cycleButtons = [...document.querySelectorAll('[data-cycle]')];
+  const cycleNote = document.getElementById('cycle-note');
+  const captions = [...document.querySelectorAll('[data-price-caption]')];
+  cycleButtons.forEach(button => button.addEventListener('click', () => {
+    const annual = button.dataset.cycle === 'annual';
+    cycleButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    if (cycleNote) cycleNote.textContent = annual ? 'Annual membership preview' : 'Monthly membership preview';
+    captions.forEach(item => item.textContent = annual ? 'Annual billing option planned' : 'Monthly billing option planned');
+  }));
+  const status = document.getElementById('plan-status');
+  document.querySelectorAll('[data-plan]').forEach(button => button.addEventListener('click', () => {
+    const plan = button.dataset.plan;
+    if (!status) return;
+    status.textContent = plan === 'NEX Free'
+      ? 'NEX Free is the current preview experience. Account sign-in and synchronised viewing features will be connected separately.'
+      : plan + ' has not opened for purchase yet. Secure checkout, subscription records and payment verification must be implemented before payments can be accepted.';
+    status.classList.add('show');
+    status.scrollIntoView({behavior:'smooth',block:'nearest'});
+  }));
+})();
 </script>
-  <script src="assets/js/app.js"></script>
+<script src="assets/js/app.js"></script>
 </body>
 </html>
