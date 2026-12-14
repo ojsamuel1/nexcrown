@@ -1,34 +1,32 @@
-# NEX CROWN — Flagship Frontend
+# NEX CROWN — Global Black & Gold Redesign
 
 Tagline: YOUR WORLD. YOUR ENTERTAINMENT.
 
-## Upload
-Upload the contents of this folder to the ROOT of the GitHub repository (not the enclosing folder). Keep `assets/css`, `assets/js`, and `assets/images` paths unchanged. GitHub Pages should publish from the selected branch/root folder.
+## What changed
+- Applied the approved Obsidian Black, Royal Gold, Midnight Slate and Champagne White identity.
+- Removed the electric-blue accent from the stylesheet and interactive states.
+- Kept the existing eight-page project and official logo assets.
+- Preserved responsive navigation, catalogue search, local-device watchlist and accessibility improvements.
+- Kept clear prototype notices wherever a real service is not yet connected.
 
-## Included
-- Responsive home, movies, drama, football, watch, profile, premium and admin preview pages.
-- Official NEX CROWN logo used throughout.
-- Responsive mobile navigation, catalogue search, local-device watchlist and accessibility improvements.
-- Clear prototype labels where live services are not connected.
+## Pages included
+- `index.html` — Home
+- `movies.html` — Movies
+- `drama.html` — Series and episodes discovery
+- `football.html` — Football centre preview
+- `watch.html` — Viewing experience preview
+- `profile.html` — Account experience preview
+- `premium.html` — Membership preview
+- `admin.html` — Administration concept (not secured)
 
-## Important production status
-This package is a polished static frontend, not a complete commercial streaming platform. GitHub Pages cannot safely provide authentication, private admin permissions, payment verification, video entitlements, secure user data, or server-side ad rewards by itself.
+## Upload to GitHub Pages
+1. Download and extract this ZIP.
+2. Open the extracted folder.
+3. Upload the files and folders INSIDE it to the root of `ojsamuel1/nexcrown` (do not upload an extra enclosing folder).
+4. Keep `assets/css`, `assets/js`, and `assets/images` paths unchanged.
+5. Commit the changes, wait for GitHub Pages to publish, then test in a private/incognito browser window.
 
-Before accepting users or payments, connect:
-1. A production backend/database and authentication provider (server-side role enforcement, password recovery, email verification, rate limiting).
-2. A licensed video delivery/storage provider with signed playback URLs, adaptive streaming, subtitles, resume progress and DRM where rights holders require it.
-3. A payment provider with server-verified webhooks, subscription lifecycle handling, receipts, refunds and fraud controls.
-4. A rewarded-ad provider whose server-side callbacks verify completed views before granting one-view entitlements.
-5. A licensed football data provider for fixtures, scores, standings and match events.
-6. Broadcast rights for each territory, competition and platform. Do not embed unlicensed live streams.
-7. A secured admin application/API, audit logs, moderation tools, backups and least-privilege access.
-8. Privacy policy, terms, cookie notice, content ratings, copyright/takedown process, support contact and regional compliance review.
+## Production status — read before launch
+This is a frontend redesign, not a production streaming service. The catalogue includes illustrative placeholder titles. GitHub Pages alone cannot securely provide authentication, private admin permissions, payment verification, subscription entitlements, server-side rewarded-ad validation, protected video playback or live football broadcasts.
 
-## Security
-The admin page is a public design preview only. Do not put secrets, API keys, customer records or payment controls in this static repository. Do not treat front-end checks as security.
-
-## Current demo behaviours
-- Search filters the sample catalogue on the current page.
-- Watchlist is stored only in the current browser/device and is not synced.
-- Profile form deliberately does not send or store credentials.
-- Football and video areas are labelled as previews until official data and licensed streams are connected.
+Before accepting customers or payments, connect a production backend, authentication and role enforcement, licensed video delivery with signed playback, payment webhooks, a verified advertising provider, licensed sports data/broadcast rights, monitoring, backups, privacy/legal policies and customer support. Never place service-role keys or payment secrets in browser JavaScript.
